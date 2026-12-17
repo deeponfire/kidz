@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Money Mates
 
-## Getting Started
+A responsive, single-page money-maths practice app for children and adults, including people with intellectual disabilities. It helps learners practise addition and subtraction with Indian rupees and paise through everyday situations such as shopping, snacks, and saving money.
 
-First, run the development server:
+The app is Tamil-first, with an English language option. Practice is untimed and presents one question at a time, with optional hints, supportive feedback, and a score.
+
+## Experimental project
+
+Money Mates is in an experimental phase and is being tried with its intended users. It is not a finished or clinically validated learning tool. The app will be refined over time based on learners' feedback, their experience using it, and the support they need to practise comfortably. Changes may include adjustments to the questions, language, layout, and learning pace.
+
+## Features
+
+- 20 questions arranged in four stages, from simple sums to larger amounts and paise.
+- Questions based on familiar, everyday money situations.
+- Optional hints and unlimited retries.
+- Answers checked in rupees and paise.
+- A calculator that appears after three incorrect answers on the current question. Empty or invalid answers do not count, and the incorrect-answer count resets when moving to the next question.
+- Responsive layouts and reduced-motion support.
+
+## Run locally
+
+You need Node.js and npm installed.
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available commands
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev    # Start the development server
+npm run lint   # Run ESLint
+npm run build  # Create a production build
+npm run start  # Serve the production build
+```
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
